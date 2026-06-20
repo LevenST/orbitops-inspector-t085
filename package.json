@@ -1,0 +1,11 @@
+{
+  "name": "orbitops-inspector-t085",
+  "version": "1.0.0",
+  "description": "Code-understanding benchmark for a 3D interactive visualization inspection pipeline.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "inspect": "node ./bin/orbit-inspect.js --fixture ./fixtures/factory-floor.json --time 1650 --pointer 267,262"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,103 @@
+{
+  "siteId": "line-7-north",
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "camera": {
+    "target": [7.2, 3.4, 1.1],
+    "distance": 13.5,
+    "yawDeg": -36,
+    "pitchDeg": 42,
+    "fovDeg": 44,
+    "near": 0.25,
+    "far": 40
+  },
+  "zones": [
+    {
+      "id": "cold-chain",
+      "label": "Cold Chain Buffer",
+      "polygon": [[2, 0, 0], [7.5, 0, 0], [7.5, 4.2, 0], [2, 4.2, 0]],
+      "heightRange": [0, 2.6]
+    },
+    {
+      "id": "north-dock",
+      "label": "North Dock",
+      "polygon": [[8.5, 5.5, 0], [12, 5.5, 0], [12, 8.3, 0], [8.5, 8.3, 0]],
+      "heightRange": [0, 3.4]
+    }
+  ],
+  "assets": [
+    {
+      "id": "pump-A",
+      "label": "Pump A",
+      "type": "machine",
+      "position": [5.2, 2.15, 0],
+      "height": 1.4,
+      "tags": ["cold-chain", "pump"],
+      "activeWindow": [0, 4000]
+    },
+    {
+      "id": "forklift-17",
+      "label": "Forklift 17",
+      "type": "vehicle",
+      "position": [5.8, 1.9, 0],
+      "height": 1.9,
+      "tags": ["cold-chain", "vehicle"],
+      "activeWindow": [0, 1200]
+    },
+    {
+      "id": "cart-22",
+      "label": "Cart 22",
+      "type": "cart",
+      "position": [3.25, 3.35, 0],
+      "height": 0.9,
+      "tags": ["cold-chain", "inventory"],
+      "activeWindow": [900, 2800]
+    },
+    {
+      "id": "dock-reader",
+      "label": "Dock Reader",
+      "type": "sensor",
+      "position": [10.25, 6.8, 0.6],
+      "height": 0.6,
+      "tags": ["north-dock", "rfid"],
+      "activeWindow": [0, 4000]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "pump-A",
+      "label": "Pump A status",
+      "assetId": "pump-A",
+      "localOffset": [0.15, 0.05, 1.25],
+      "radiusPx": 26,
+      "priority": 4,
+      "activeWindow": [0, 4000]
+    },
+    {
+      "id": "north-dock",
+      "label": "North dock queue",
+      "position": [10.15, 6.75, 0.95],
+      "radiusPx": 34,
+      "priority": 7,
+      "activeWindow": [1200, 2600]
+    },
+    {
+      "id": "cold-chain-door",
+      "label": "Cold chain door",
+      "position": [2.4, 0.2, 1.1],
+      "radiusPx": 22,
+      "priority": 5,
+      "activeWindow": [0, 4000]
+    }
+  ],
+  "occluders": [
+    {
+      "id": "rack-west",
+      "label": "Tall west rack",
+      "min": [4.65, 1.25, 0],
+      "max": [4.95, 3.15, 2.8]
+    }
+  ]
+}
